@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Dev Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <div id="container">
+        <div class="header">
+            <span class="header-icon">🐙</span>
+            <h1>GitHub Dev Finder</h1>
+            <p class="subtitle">Discover any GitHub developer instantly</p>
+        </div>
+        
+        <div class="search-container">
+            <input type="text" id="username" placeholder="Enter GitHub username..." />
+            <button id="search" onclick="getUser()">🔍 Search</button>
+        </div>
+        
+        <div id="profile"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
